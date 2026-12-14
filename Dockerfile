@@ -1,3 +1,3 @@
-FROM docker.elastic.co/elasticsearch/elasticsearch:9.5.7
+FROM docker.elastic.co/elasticsearch/elasticsearch:9.6.0
 RUN elasticsearch-plugin install --batch analysis-kuromoji \
     && elasticsearch-plugin install --batch analysis-icu
